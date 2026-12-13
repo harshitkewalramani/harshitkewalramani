@@ -32,6 +32,14 @@ I analyzed Olist e-commerce data to understand how delivery delays relate to cus
 
 [View project →](https://github.com/harshitkewalramani/E-Commerce-Delivery-CX-Risk-Analytics)
 
+### 💳 Collections Recovery Analytics (Case Assignment)
+
+**SQL · Python · Excel · Data Quality · Attribution**
+
+I audited a reported 11% recovery improvement, built a cleaned dataset with SQL and Python, and recommended a randomized pilot before any large rollout.
+
+[View project →](https://github.com/harshitkewalramani/credresolve-data-analyst-assignment)
+
 ## Currently Learning
 
 I'm continuing to improve my skills in analytics, statistics, experimentation, and business intelligence through hands-on projects.
